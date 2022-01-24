@@ -1,3 +1,3 @@
-Welcome to the qwik wiki!
+Welcome to the Qwik wiki!
 
-- [Brainstorming]
+- [[Brainstorming]]
